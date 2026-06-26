@@ -8,8 +8,6 @@ Focus on brain decoding, neural representation analysis, visual reconstruction, 
 
 * **{Haynes06}** John-Dylan Haynes and Geraint Rees. *Decoding Mental States from Brain Activity in Humans*. Nature Reviews Neuroscience, 2006. `A major review on decoding mental states and cognitive representations from human brain activity.`
 
----
-
 # Visual Encoding and Decoding
 
 * **{Kay08}** Kendrick N. Kay et al. *Identifying Natural Images from Human Brain Activity*. Nature, 2008. `Demonstrated that natural images can be identified from human brain activity using encoding models.`
@@ -20,8 +18,6 @@ Focus on brain decoding, neural representation analysis, visual reconstruction, 
 
 * **{Horikawa17}** Tomoyasu Horikawa and Yukiyasu Kamitani. *Generic Decoding of Seen and Imagined Objects Using Hierarchical Visual Features*. Nature Communications, 2017. `Connected hierarchical visual features from deep networks with decoding seen and imagined objects from brain activity.`
 
----
-
 # Semantic Representation and Naturalistic Stimuli
 
 * **{Huth16}** Alexander G. Huth et al. *Natural Speech Reveals the Semantic Maps that Tile Human Cerebral Cortex*. Nature, 2016. `Mapped semantic representations across the cortex using natural speech stimuli.`
@@ -29,8 +25,6 @@ Focus on brain decoding, neural representation analysis, visual reconstruction, 
 * **{Nastase20}** Samuel A. Nastase et al. *Narratives: fMRI Data for Evaluating Models of Naturalistic Language Comprehension*. Scientific Data, 2020. `Provided a useful dataset for studying brain responses to naturalistic language and narrative stimuli.`
 
 * **{Schrimpf21}** Martin Schrimpf et al. *The Neural Architecture of Language: Integrative Modeling Converges on Predictive Processing*. PNAS, 2021. `Compared language models with brain responses and connected computational language representations with neural data.`
-
----
 
 # Deep Learning and Brain Reconstruction
 
