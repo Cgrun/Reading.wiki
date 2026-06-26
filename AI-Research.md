@@ -101,27 +101,8 @@ Shaped modern artificial intelligence, including deep learning, representation l
 * **{Rombach22}** Latent Diffusion is relevant to biomedical image generation and enhancement.
 * **{Gu23}** Mamba and **{Liu24}** KAN are useful for tracking alternative neural architectures.
 
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p> </p>
-<p> </p>
-<p> </p>
-<p> </p>
-<p> </p>
+<p>
+  <br>
+<br>
+</p>
 <p align=center> Got ya! </p>
-
-Got ya!
