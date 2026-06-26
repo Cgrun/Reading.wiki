@@ -155,4 +155,4 @@ Shaped modern artificial intelligence, including deep learning, representation l
 ---
 
 
-                                                          Got ya!
+_Got ya!_
