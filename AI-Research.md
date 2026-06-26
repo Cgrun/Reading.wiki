@@ -1,4 +1,4 @@
-This page collects selected papers, reports, and model releases that shaped modern artificial intelligence, including deep learning, representation learning, generative models, Transformers, large language models, vision-language learning, and efficient neural architectures.
+Shaped modern artificial intelligence, including deep learning, representation learning, generative models, Transformers, large language models, vision-language learning, and efficient neural architectures and maybe something else :D
 
 ---
 
