@@ -1,5 +1,3 @@
-# Neuroimaging Analysis: Atlases, Registration, and Morphometry
-
 Focus on brain atlases, anatomical parcellation, image registration, spatial normalization, cortical surface analysis, and morphometric analysis.
 
 ---
