@@ -1,6 +1,3 @@
-
-# Neuroimaging Analysis: Brain Decoding and Representation
-
 Focus on brain decoding, neural representation analysis, visual reconstruction, semantic mapping, and the connection between neuroimaging signals and machine learning representations.
 
 ---
