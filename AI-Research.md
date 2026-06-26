@@ -122,6 +122,6 @@ Shaped modern artificial intelligence, including deep learning, representation l
 <p> </p>
 <p> </p>
 <p> </p>
-<p> </p>
+<p align=center> Got ya! </p>
 
-<center>Got ya!</center> 
+Got ya!
