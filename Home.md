@@ -1,7 +1,5 @@
-# Welcome to the Reading wiki!
-This wiki records my reading in AI, Computer Vision, medical image analysis and Reliable Representation Learning.
 # Welcome to Changrun Jia's Reading List
-
+This wiki records my reading in AI, Computer Vision, medical image analysis and Reliable Representation Learning.
 * [[AI Research]]
 * [[Neuroimaging Analysis]]
 * [[Neuroimaging Analysis: MRI Segmentation]]
