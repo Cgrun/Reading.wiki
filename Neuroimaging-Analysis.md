@@ -1,4 +1,4 @@
-This page collects selected milestone papers, methods, software papers, and deep learning works in neuroimaging analysis. The focus is on MRI / fMRI analysis, brain atlas construction, registration, segmentation, diffusion MRI, functional connectivity, and learning-based neuroimage representation.
+The focus is on MRI / fMRI analysis, brain atlas construction, registration, segmentation, diffusion MRI, functional connectivity, and learning-based neuroimage representation.
 
 ---
 
