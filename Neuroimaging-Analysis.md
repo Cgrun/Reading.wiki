@@ -159,6 +159,4 @@ The focus is on MRI / fMRI analysis, brain atlas construction, registration, seg
 * **{Isensee21}** nnU-Net is important for understanding strong modern biomedical segmentation pipelines.
 * **{Iglesias15}** and **{VanLeemput09}** are especially relevant to hippocampal subfield segmentation and anatomical representation learning.
 * **{Takagi23}** connects neuroimaging analysis with modern generative models and representation learning.
-* **{Litjens17}**, **{Akkus17}**, and **{Shen17}** are useful survey papers for building a stronger overview of deep learning in medical and neuroimaging analysis.
-
-My current priority is to understand how reliable visual representations, anatomical priors, and neural network architectures can improve medical image segmentation and neuroimaging analysis.
+* **{Litjens17}**, **{Akkus17}**, and **{Shen17}** are useful survey papers for building a stronger overview of deep learning in medical and neuroimaging 
