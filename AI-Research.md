@@ -117,11 +117,11 @@ Shaped modern artificial intelligence, including deep learning, representation l
 <p></p>
 <p></p>
 <p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
-<p></p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 
 <center>Got ya!</center> 
