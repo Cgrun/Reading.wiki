@@ -3,9 +3,7 @@ Focus on brain decoding, neural representation analysis, visual reconstruction, 
 # Multi-Voxel Pattern Analysis and Brain Representation
 
 * **{Haxby01}** James V. Haxby et al. *Distributed and Overlapping Representations of Faces and Objects in Ventral Temporal Cortex*. Science, 2001. `A landmark paper showing that distributed patterns of brain activity can represent visual object categories.`
-
 * **{Norman06}** Kenneth A. Norman et al. *Beyond Mind-Reading: Multi-Voxel Pattern Analysis of fMRI Data*. Trends in Cognitive Sciences, 2006. `Popularized MVPA as a framework for decoding information from distributed brain activity patterns.`
-
 * **{Haynes06}** John-Dylan Haynes and Geraint Rees. *Decoding Mental States from Brain Activity in Humans*. Nature Reviews Neuroscience, 2006. `A major review on decoding mental states and cognitive representations from human brain activity.`
 
 # Visual Encoding and Decoding
