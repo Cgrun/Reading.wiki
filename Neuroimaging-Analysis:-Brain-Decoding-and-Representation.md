@@ -1,7 +1,5 @@
 Focus on brain decoding, neural representation analysis, visual reconstruction, semantic mapping, and the connection between neuroimaging signals and machine learning representations.
 
----
-
 # Multi-Voxel Pattern Analysis and Brain Representation
 
 * **{Haxby01}** James V. Haxby et al. *Distributed and Overlapping Representations of Faces and Objects in Ventral Temporal Cortex*. Science, 2001. `A landmark paper showing that distributed patterns of brain activity can represent visual object categories.`
