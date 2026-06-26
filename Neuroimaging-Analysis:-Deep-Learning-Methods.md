@@ -1,5 +1,3 @@
-# Neuroimaging Analysis: Deep Learning Methods
-
 Deep learning methods for neuroimaging analysis, including CNNs, U-Net variants, Transformers, self-supervised learning, generative models, and foundation-model-inspired approaches.
 
 ---
