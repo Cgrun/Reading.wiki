@@ -6,7 +6,7 @@ https://www.kaggle.com/competitions/grasp-and-lift-eeg-detection/data
 
 https://moabb.neurotechx.com/docs/generated/moabb.datasets.Yi2025.html
 
-(need to change network)(direct downloader dont click) https://ndownloader.figshare.com/files/42320127
+(need to change network) (direct downloader dont click) https://ndownloader.figshare.com/files/42320127
 
 ## Jeong2020
 
@@ -20,6 +20,18 @@ https://zenodo.org/records/5882500
 
 (need to change network) https://figshare.com/articles/dataset/28831730
 
+(direct downloader dont click) > https://ndownloader.figshare.com/files/57432889
+
+> https://ndownloader.figshare.com/files/57433693
+
+> https://ndownloader.figshare.com/files/57435691
+
+> https://ndownloader.figshare.com/files/57435694
+
+> https://ndownloader.figshare.com/files/57560707
+
+> https://ndownloader.figshare.com/files/57560710
+
 ## Ma2020
 
 https://doi.org/10.7910/DVN/RBN3XG
@@ -32,6 +44,9 @@ https://zenodo.org/records/18967205
 
 (need to change network) https://doi.org/10.6084/m9.figshare.5579461.v1
 
+(direct downloader dont click) https://ndownloader.figshare.com/files/9700792
+
 ## BCI Competition 2020 Upper Limb
 
 https://osf.io/pq7vb/
+
