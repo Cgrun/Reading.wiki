@@ -2,6 +2,8 @@
 
 https://www.kaggle.com/competitions/grasp-and-lift-eeg-detection/data
 
+https://springernature.figshare.com/collections/WAY_EEG_GAL_Multi_channel_EEG_Recordings_During_3_936_Grasp_and_Lift_Trials_with_Varying_Weight_and_Friction/988376/2
+
 ## FineMI / Yi2025 — MOABB
 
 https://moabb.neurotechx.com/docs/generated/moabb.datasets.Yi2025.html
