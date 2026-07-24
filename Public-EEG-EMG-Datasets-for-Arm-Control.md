@@ -6,7 +6,7 @@ https://www.kaggle.com/competitions/grasp-and-lift-eeg-detection/data
 
 https://moabb.neurotechx.com/docs/generated/moabb.datasets.Yi2025.html
 
-(need to change network) https://ndownloader.figshare.com/files/42320127
+(need to change network)(direct downloader dont click) https://ndownloader.figshare.com/files/42320127
 
 ## Jeong2020
 
