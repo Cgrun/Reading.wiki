@@ -1,10 +1,12 @@
 ## WAY-EEG-GAL
 
-https://springernature.figshare.com/collections/WAY_EEG_GAL_Multi_channel_EEG_Recordings_During_3_936_Grasp_and_Lift_Trials_with_Varying_Weight_and_Friction/988376
+https://www.kaggle.com/competitions/grasp-and-lift-eeg-detection/data
 
-## FineMI / Yi2025
+## FineMI / Yi2025 — MOABB
 
-https://figshare.com/articles/dataset/Data/24123303
+https://moabb.neurotechx.com/docs/generated/moabb.datasets.Yi2025.html
+
+(need to change network) https://ndownloader.figshare.com/files/42320127
 
 ## Jeong2020
 
@@ -16,7 +18,7 @@ https://zenodo.org/records/5882500
 
 ## Chang2025
 
-https://figshare.com/articles/dataset/28831730
+(need to change network) https://figshare.com/articles/dataset/28831730
 
 ## Ma2020
 
@@ -28,7 +30,7 @@ https://zenodo.org/records/18967205
 
 ## Zhang2017
 
-https://doi.org/10.6084/m9.figshare.5579461.v1
+(need to change network) https://doi.org/10.6084/m9.figshare.5579461.v1
 
 ## BCI Competition 2020 Upper Limb
 
